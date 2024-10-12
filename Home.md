@@ -4,7 +4,7 @@ Main page for SWPP Team 03 project
 
 ## Design Documents
 
-- [개발계획서](Proposal)
+- [프로젝트 제안서](Proposal)
 
 ## Spec Documents
 
