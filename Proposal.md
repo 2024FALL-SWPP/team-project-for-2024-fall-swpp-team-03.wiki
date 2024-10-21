@@ -159,6 +159,7 @@
 ### 프로덕트 백로그
 
 - [Trello](https://trello.com/b/rQ5yKs74/main-board)를 사용하여 관리
+- 우선순위 순으로 배치
 - Effort (Story Point) 사용하여 일정 예측
   - 1 - 0.5D
   - 2 - 1D
