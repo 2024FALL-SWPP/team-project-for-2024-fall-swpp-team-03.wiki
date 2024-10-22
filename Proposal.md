@@ -238,11 +238,12 @@
 ### 형상 관리 계획
 
 - GitHub 사용
-- [TBD(Trunk-Based Development)](https://trunkbaseddevelopment.com/) 사용: main branch에서 직접 branch를 뽑아서 사용
+- 브랜칭 모델은 [TBD(Trunk-Based Development)](https://trunkbaseddevelopment.com/) 사용: main, develop 구분 없이 trunk 하나에서 개발
 - Prefab 사용하여 동시 작업 중 Conflict 최소화
-- [Convention](https://gist.github.com/integraldx/3a1bc48e8e6ad1ff44e7b315b6c3b0d9)
+- [Coding Convention](https://gist.github.com/integraldx/3a1bc48e8e6ad1ff44e7b315b6c3b0d9)은 전체적으로 링크에 첨부되어있는 내용 적용. (integraldx는 PM 전민혁의 핸들입니다.)
+- 커밋 메세지에 [Conventional Commit](https://www.conventionalcommits.org/ko/v1.0.0/) 적용
 - Jetbrains Rider 사용
-- CI/CD
+- CI/CD 적용
 - GitHub Actions, Custom runner
 - Mac Mini M2
 
