@@ -58,6 +58,8 @@ dc8a46a add: medieval models pack
 
 ![sprint1 flowchart](img/sprint1_flowchart.png)
 
+<span style="background-color:#a79ddd"> TODO </span
+
 ### 백로그
 
 - 정립된 스테이지 작업 프로세스 기반으로 체크리스트 생성
