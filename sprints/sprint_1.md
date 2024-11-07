@@ -56,9 +56,9 @@ dc8a46a add: medieval models pack
 
 ## 계획 조정
 
-<p>$\color{#a79ddd}■$</p> To Do
-<p>$\color{#91aedd}■$</p> In Progress
-<p>$\color{#68c69e}■$</p> Done 
+<p>$\color{#a79ddd}■$</p>To Do
+<p>$\color{#91aedd}■$</p>In Progress
+<p>$\color{#68c69e}■$</p>Done 
 
 ![sprint1 flowchart](img/sprint1_flowchart.png)
 
