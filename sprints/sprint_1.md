@@ -56,7 +56,7 @@ dc8a46a add: medieval models pack
 
 ## 계획 조정
 
-$\color{#a79ddd}■$<To Do
+$\color{#a79ddd}■$ To Do
 <p>$\color{#91aedd}■$</p>In Progress
 <p>$\color{#68c69e}■$</p>Done 
 
