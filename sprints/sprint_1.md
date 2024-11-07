@@ -61,6 +61,7 @@ dc8a46a add: medieval models pack
 <p>$\color{#a79ddd}TODO$</p>
 <p>$\color{#91aedd}TODO$</p>
 <p>$\color{#68c69e}TODO$</p>
+<code style="color : name_color">text</code>
 
 ### 백로그
 
