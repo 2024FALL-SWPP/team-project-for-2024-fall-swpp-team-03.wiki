@@ -56,7 +56,7 @@ dc8a46a add: medieval models pack
 
 ## 계획 조정
 
-![sprint1 flowchart](../img/sprint1_flowchart.png)
+![sprint1 flowchart](img/sprint1_flowchart.png)
 
 ### 백로그
 
@@ -98,4 +98,4 @@ dc8a46a add: medieval models pack
 
 ### 보드
 
-![Kanban caputre of 241107](../img/boardcapture_1107.png)
+![Kanban caputre of 241107](img/boardcapture_1107.png)
