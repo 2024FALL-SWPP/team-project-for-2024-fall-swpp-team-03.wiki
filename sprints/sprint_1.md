@@ -59,6 +59,7 @@ dc8a46a add: medieval models pack
 ![sprint1 flowchart](img/sprint1_flowchart.png)
 
 <span style="background-color:#a79ddd"> TODO </span>
+<span style="color:red"> Q빨간색 </span>
 
 ### 백로그
 
