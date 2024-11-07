@@ -8,4 +8,9 @@ Main page for SWPP Team 03 project
 
 ## Spec Documents
 
+- [기획서](기획서)
+- [유니티 에셋 명시서](유니티-에셋-명시서)
+
 ## Conventions & Rules
+
+[링크](https://gist.github.com/integraldx/3a1bc48e8e6ad1ff44e7b315b6c3b0d9)
