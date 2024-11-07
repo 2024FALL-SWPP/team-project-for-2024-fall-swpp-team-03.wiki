@@ -95,3 +95,7 @@ dc8a46a add: medieval models pack
 - Stage 4 퍼즐 디자인 - 정원준
 - Stage 5 퍼즐 디자인 - 정원준
 - Stage 0 퍼즐 디자인 - 정원준
+
+### 보드
+
+![Kanban caputre of 241107](../img/boardcapture_1107.png)
