@@ -59,9 +59,8 @@ dc8a46a add: medieval models pack
 ![sprint1 flowchart](img/sprint1_flowchart.png)
 
 <p>$\color{#a79ddd}TODO$</p>
-![#f03c15](https://placehold.co/15x15/f03c15/f03c15.png) `#f03c15`
-![#c5f015](https://placehold.co/15x15/c5f015/c5f015.png) `#c5f015`
-![#1589F0](https://placehold.co/15x15/1589F0/1589F0.png) `#1589F0`
+<p>$\color{#91aedd}TODO$</p>
+<p>$\color{#68c69e}TODO$</p>
 
 ### 백로그
 
