@@ -58,7 +58,7 @@ dc8a46a add: medieval models pack
 
 ![sprint1 flowchart](img/sprint1_flowchart.png)
 
-<p><$\color{#a79ddd}TODO$</p>
+<p>$\color{#a79ddd}TODO$</p>
 
 ### 백로그
 
