@@ -17,8 +17,8 @@ Main page for SWPP Team 03 project
 
 ## Sprints
 
-1. [Sprint 1](sprints/sprint_1)
-1. [Sprint 2](sprints/sprint_2)
-1. [Sprint 3](sprints/sprint_3)
-1. [Sprint 4](sprints/sprint_4)
-1. [Sprint 5](sprints/sprint_5)
+1. [Sprint 1](sprint_1)
+1. [Sprint 2](sprint_2)
+1. [Sprint 3](sprint_3)
+1. [Sprint 4](sprint_4)
+1. [Sprint 5](sprint_5)
