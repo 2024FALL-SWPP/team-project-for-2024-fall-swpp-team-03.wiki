@@ -47,6 +47,10 @@
 - 마스터 Input System 디자인 완료
 - 효과음 에셋
 
+## Chart
+
+![Flow Diagram](img/sprint2_flow.png)
+
 ### 중간 조정 사항
 
 - 카메라 컨트롤: 김연재, 김지후 Pair로 이전
