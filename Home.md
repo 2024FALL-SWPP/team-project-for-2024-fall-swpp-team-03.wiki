@@ -8,7 +8,10 @@ Main page for SWPP Team 03 project
 
 ## Spec Documents
 
-- [기획서](기획서)
+- [스테이지 기획서](스테이지 기획서)
+- [에셋 기획서](에셋 기획서)
+- [용어 정의](용어 정의)
+- [테스트 케이스](테스트 케이스)
 - [유니티 에셋 명시서](유니티-에셋-명시서)
 
 ## Conventions & Rules
