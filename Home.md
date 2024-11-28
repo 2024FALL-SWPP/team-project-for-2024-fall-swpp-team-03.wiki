@@ -8,7 +8,7 @@ Main page for SWPP Team 03 project
 
 ## Spec Documents
 
-- [스테이지 기획서](스테이지-기획서)
+- [스테이지 기획서][링크](https://gist.github.com/integraldx/3a1bc48e8e6ad1ff44e7b315b6c3b0d9)
 - [에셋 기획서](에셋-기획서)
 - [용어 정의](용어-정의)
 - [테스트 케이스](테스트-케이스)
