@@ -9,10 +9,10 @@ Main page for SWPP Team 03 project
 ## Spec Documents
 
 - [용어 정의](https://docs.google.com/spreadsheets/d/1MYjXt6zT4iqNTp68OvxEc485k1_lM4CDgz1SfLXKbpk/edit?usp=drive_link)
-- [스테이지 기획서](https://docs.google.com/spreadsheets/d/1F6nsoQi5xkzm3C-9mYTQ1wVtGfQLND4Lj7OUCqbmhjA/edit?usp=drive_link)
 - [에셋 기획서](https://docs.google.com/spreadsheets/d/1oFWm3P8v-1VS19Ub4nAjRWvM8Q4Xpd5cmEWyAfkwICc/edit?usp=drive_link)
-- [테스트 케이스](https://docs.google.com/spreadsheets/d/1we7UW4qIK2VqOh-znoSiv9xZsbei_SDM7qtCuA-7Bbk/edit?usp=drive_link)
 - [유니티 에셋 명시서](유니티-에셋-명시서)
+- [스테이지 기획서](https://docs.google.com/spreadsheets/d/1F6nsoQi5xkzm3C-9mYTQ1wVtGfQLND4Lj7OUCqbmhjA/edit?usp=drive_link)
+- [테스트 케이스](https://docs.google.com/spreadsheets/d/1we7UW4qIK2VqOh-znoSiv9xZsbei_SDM7qtCuA-7Bbk/edit?usp=drive_link)
 
 ## Conventions & Rules
 
