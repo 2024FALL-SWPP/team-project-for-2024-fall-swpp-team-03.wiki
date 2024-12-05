@@ -44,6 +44,10 @@
 
 ### Chart
 
+이 차트는 Cumulative flow 차트로, Sprint Burndown Chart와 비슷한 역할을 하지만 칸반 보드 전체를 스코프로 하여 티켓을 카운팅할 수 있다는 차이점이 있다.
+
+첨부하는 이미지는 스프린트 기간 동안의 Cumulative flow 차트이다.
+
 ![Cumulative flow](img/sprint3_flow.png)
 
 - 연보라색은 To-do
